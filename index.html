@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&amp;family=Lexend:wght@400;500;600;700&amp;family=Cairo:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 48
+    }
+@keyframes teacher-sway {
+    0%, 100% {
+        transform: rotate(-2deg) translateY(0);
+        } 50% {
+        transform: rotate(3deg) translateY(-10px);
+        }
+    }
+.masha-anim {
+    animation: teacher-sway 3s ease-in-out infinite;
+    transform-origin: bottom center
+    }
+.forest-bg {
+    background-image: linear-gradient(rgba(255, 249, 237, 0.85), rgba(255, 249, 237, 0.85)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuA6GNNQ_dy7PQZvMHLPjon1TBLk3ZWJ34OQczGgu1K4xZD_2pMtMlMWjWDhvuAtvm3lmrUjr7kRVOu-9ARdh20rTw6cgFjbByIolybqI6DimgKy0HwfFNftHJsRQE-mkEQvfI0o28CNRHWtLbDPuZBfGvvpdNJZTOfT4fyma_JRvEki_OEwWPCsDx-jioOHlNauDO_-wtTiWx_kaytRux8J0jQIMn91zf2j9rMUgySfUoZgikkE-WXm1XCaOBmtEEj3mVNeHkgRCjN-);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center
+    }
+.wood-texture {
+    background-image: radial-gradient(circle at 2px 2px, rgba(120, 66, 18, 0.05) 1px, transparent 0);
+    background-size: 24px 24px
+    }
+.button-3d {
+    transition: all 0.1s ease
+    }
+.button-3d:active {
+    transform: translatey(4px);
+    box-shadow: none !important
+    }
+.sticker-effect {
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1)
+    }
+body {
+    cursor: url(https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/pets/default/24px.svg), auto
+    }
+@keyframes pulse-audio {
+    0% {
+        transform: scale(1);
+        } 50% {
+        transform: scale(1.1);
+        } 100% {
+        transform: scale(1);
+        }
+    }
+.audio-active {
+    animation: pulse-audio 0.6s infinite ease-in-out
+    }
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.5)
+    }</style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#e8e2d6",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#ede8dc",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#b40063",
+                      "on-surface": "#1d1c15",
+                      "inverse-on-surface": "#f6f0e4",
+                      "tertiary-fixed": "#ffdcc1",
+                      "on-secondary-fixed-variant": "#295000",
+                      "outline": "#8c7078",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#333029",
+                      "surface-dim": "#dfd9ce",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#ffb0c9",
+                      "tertiary": "#805123",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#b6f081",
+                      "tertiary-fixed-dim": "#f9ba82",
+                      "on-primary-fixed": "#3e001e",
+                      "on-tertiary-fixed": "#2e1500",
+                      "on-surface-variant": "#584047",
+                      "surface-container": "#f3ede1",
+                      "surface-container-highest": "#e8e2d6",
+                      "secondary-fixed-dim": "#9ed76a",
+                      "secondary": "#3a6a04",
+                      "primary-fixed-dim": "#ffb0c9",
+                      "tertiary-container": "#9d6939",
+                      "on-primary-fixed-variant": "#8e004d",
+                      "on-background": "#1d1c15",
+                      "on-tertiary-fixed-variant": "#683d0f",
+                      "on-secondary-container": "#3e6f0a",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#fff9ed",
+                      "surface": "#fff9ed",
+                      "on-error": "#ffffff",
+                      "background": "#fff9ed",
+                      "primary-fixed": "#ffd9e3",
+                      "on-secondary-fixed": "#0d2000",
+                      "surface-container-low": "#f9f3e7",
+                      "secondary-fixed": "#b9f383",
+                      "primary-container": "#d72b7c",
+                      "outline-variant": "#e0bec7",
+                      "surface-tint": "#b80566",
+                      "on-tertiary-container": "#fffbff",
+                      "on-primary-container": "#fffbff",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "touch-target": "64px",
+                      "margin": "32px"
+              },
+              "fontFamily": {
+                      "body-md": ["Lexend"],
+                      "label-lg": ["Lexend"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "arabic-display": ["Cairo"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Lexend"]
+              },
+              "fontSize": {
+                      "body-md": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-lg": ["20px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                      "arabic-display": ["72px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "body-lg": ["24px", {"lineHeight": "1.5", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="text-on-background min-h-screen flex flex-col font-body-md overflow-x-hidden forest-bg">
+<!-- Top Navigation -->
+<header class="bg-[#fdf5e6]/90 backdrop-blur-md dark:bg-stone-900/90 font-['Plus_Jakarta_Sans'] font-black uppercase tracking-tight docked full-width top-0 rounded-b-[2rem] border-b-8 border-[#d2b48c] dark:border-[#5d4037] shadow-[0_6px_0_0_rgba(120,66,18,0.3)] flex justify-between items-center px-6 py-4 w-full dir-rtl sticky z-50">
+<div class="flex items-center gap-4">
+<h1 class="text-2xl font-black text-[#784212] dark:text-[#fdf5e6] drop-shadow-sm font-arabic-display">مغامرة  الحروف مع مريم و محمود و ماشا والدب</h1>
+<div class="hidden md:block h-8 w-[2px] bg-[#d2b48c]"></div>
+<p class="text-[#E63988] font-bold text-lg hidden md:block">أهلاً يا أبطال مريم و محمود هيا نتعلم!</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 bg-[#E63988] text-white px-4 py-2 rounded-full button-3d shadow-[0_4px_0_0_#a31456] hover:scale-105 transition-all" id="music-toggle">
+<span class="material-symbols-outlined" id="music-icon">music_off</span>
+<span class="font-bold text-sm" id="music-text">تشغيل الموسيقى</span>
+</button>
+<button class="p-2 text-[#784212] hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 py-12">
+<!-- Hero Section: Teacher Masha & Current Letter -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-16">
+<!-- Masha Column -->
+<div class="lg:col-span-4 flex flex-col items-center justify-center relative">
+<div class="absolute -top-12 bg-white text-tertiary px-6 py-4 rounded-3xl sticker-effect font-arabic-display text-headline-md after:content-[''] after:absolute after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2 after:border-l-[10px] after:border-l-transparent after:border-r-[10px] after:border-r-transparent after:border-t-[10px] after:border-t-white z-20" id="masha-bubble">
+                هيا نتعلم يا أبطال مريم ومحمود!
+            </div>
+<img alt="Masha Character" class="w-64 h-auto masha-anim z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZzpdklzql_KpQY582WFx-0qO4fBXcmflzd75vMsdik-PXf-UTD6bzo08c1Xcpnt80zVF8vgem0U2CPRKAXMG8AR-4t1STQl8Eub0ArFTyDniKO0yUgUkpgvYlK1pXPMXI1yXlW2oDtSDv7lK4QIn_Xi5jWQ6QJ_EihsuDF84SaVdFvscQ8gBD_NdPpKTZSp0S1xK2EsQhD2n_cV3BXA0C9MIP-Rl0vJtZ3v3Y1tk730Ll77pZI1fnsovIu6Mq0f0KzxcHTwpx-9Uk"/>
+<div class="w-48 h-8 bg-black/10 blur-xl rounded-full mt-[-20px]"></div>
+</div>
+<!-- Active Letter Card Column -->
+<div class="lg:col-span-8">
+<div class="glass-card rounded-xl border-8 border-tertiary-fixed p-8 flex flex-col md:flex-row gap-8 items-center shadow-[0_12px_0_0_#d2b48c] wood-texture">
+<div class="bg-white rounded-[3rem] w-48 h-64 flex items-center justify-center border-4 border-primary text-primary shadow-xl shrink-0">
+<span class="text-[120px] font-arabic-display leading-none" id="main-letter-char">أ</span>
+</div>
+<div class="flex-grow text-right space-y-6">
+<div class="space-y-2">
+<span class="bg-secondary text-white px-4 py-1 rounded-full text-label-lg" id="letter-order">الحرف الأول</span>
+<h2 class="text-headline-lg font-arabic-display text-tertiary" id="main-letter-title">ألف - أسد</h2>
+</div>
+<div class="bg-white/90 backdrop-blur rounded-2xl p-6 border-2 border-tertiary-fixed shadow-inner">
+<p class="text-body-lg text-on-surface leading-relaxed" id="main-letter-desc">الألف هو ملك الحروف، مثل الأسد ملك الغابة! هل تستطيع تقليد زئير الأسد؟</p>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 bg-primary text-white py-4 rounded-2xl font-bold text-label-lg button-3d shadow-[0_6px_0_0_#8e004d] flex items-center justify-center gap-3" id="speak-action">
+<span class="material-symbols-outlined" id="speak-icon">volume_up</span>
+                            استمع للنطق
+                        </button>
+<button class="bg-secondary-container text-on-secondary-container p-4 rounded-2xl button-3d shadow-[0_6px_0_0_#3e6f0a]">
+<span class="material-symbols-outlined">brush</span>
+</button>
+</div>
+</div>
+<div class="w-full md:w-64 h-64 rounded-3xl overflow-hidden sticker-effect bg-white shrink-0">
+<img alt="Letter Illustration" class="w-full h-full object-cover transition-opacity duration-500" id="main-letter-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4g2p6KycbKEqfWZy0EXCQcUJ0HYAiI6InBItNBcfPUPbAc_WycLSB1-CpioNfuigoIFc1s3lO_Ab9PRiwgreFoXPBLxfF9sj_nMMc8z1fZQEElgsVAy-r3-WeiF71qP9aZ4iLR5npqKbxU5suNU78JlsYqy539NIOh4Z8wKcz1u9DzUwf6_sVlShRRHBLS5ILFKo_jHxF6WlE9HxtgDhM4AuuqlVZGymyzHZkhN1B5CryqRed6yMq5SlB6y5hTNp3U3KLXFgYZ1Ti"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Alphabet Bento Grid -->
+<section class="space-y-8">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-md font-arabic-display text-tertiary">قطار الحروف السعيد مريم و محمود مع ماشا</h3>
+<div class="flex gap-2">
+<span class="w-3 h-3 bg-primary rounded-full animate-bounce"></span>
+<span class="w-3 h-3 bg-secondary rounded-full animate-bounce" style="animation-delay: 0.1s"></span>
+<span class="w-3 h-3 bg-tertiary-fixed-dim rounded-full animate-bounce" style="animation-delay: 0.2s"></span>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6" id="letters-container">
+<!-- Letters injected by JS -->
+</div>
+</section>
+<!-- Progress Tracker -->
+<section class="mt-16 glass-card p-8 rounded-[3rem] border-4 border-white">
+<div class="flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-3xl" data-weight="fill">trophy</span>
+</div>
+<div>
+<h4 class="text-headline-md font-arabic-display text-tertiary">تقدمك اليوم</h4>
+<p class="text-body-md text-on-surface" id="progress-text">لقد اكتشفت ١ حروف من أصل ٢٨!</p>
+</div>
+</div>
+<div class="flex-grow max-w-xl w-full">
+<div class="relative h-8 bg-surface-container-high rounded-full overflow-hidden border-2 border-white shadow-inner">
+<div class="absolute top-0 right-0 h-full bg-secondary-container transition-all duration-1000" id="progress-bar" style="width: 3.5%"></div>
+<div class="absolute top-1/2 -translate-y-1/2 right-[3.5%] w-10 h-10 bg-primary border-4 border-white rounded-full flex items-center justify-center z-10 shadow-md transition-all duration-1000" id="progress-marker">
+<span class="material-symbols-outlined text-white text-sm">eco</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#784212]/90 backdrop-blur-md text-[#fdf5e6] font-['Plus_Jakarta_Sans'] text-sm font-medium full-width py-12 mt-auto flex flex-col md:flex-row justify-center items-center gap-8 px-8 w-full dir-rtl border-t-8 border-[#d2b48c]">
+<div class="text-[#fdf5e6] font-bold text-xl font-arabic-display">© هدية خاصة لمريم و محمود من ابراهيم العربي</div>
+<div class="flex gap-6">
+<a class="text-[#d2b48c] hover:text-white transition-colors underline" href="#">سياسة الخصوصية</a>
+<a class="text-[#d2b48c] hover:text-white transition-colors" href="#">دليل الأهل</a>
+<a class="text-[#d2b48c] hover:text-white transition-colors" href="#">تواصل معنا</a>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 dir-rtl bg-[#fdf5e6]/90 backdrop-blur-md border-t-8 border-[#d2b48c] shadow-[0_-6px_15px_rgba(0,0,0,0.1)] rounded-t-[2.5rem]">
+<a class="flex flex-col items-center justify-center bg-[#E63988] text-white rounded-2xl px-5 py-2 shadow-[0_4px_0_0_rgba(163,20,86,1)] translate-y-[-8px]" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-extrabold text-xs">الغابة</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#784212] px-4 py-2" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-extrabold text-xs">الدروس</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#784212] px-4 py-2" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-extrabold text-xs">الملصقات</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#784212] px-4 py-2" href="#">
+<span class="material-symbols-outlined">supervisor_account</span>
+<span class="font-extrabold text-xs">الأهل</span>
+</a>
+</nav>
+<audio id="bg-music" loop="">
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"/>
+</audio>
+<script>
+    const alphabet = [
+        { char: 'أ', name: 'أَلِف', word: 'أَسَد', img: 'https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&q=80&w=400', desc: 'الألف هو ملك الحروف، مثل الأسد ملك الغابة! ماشا تحب زئير الأسد القوي.', order: 'الأول' },
+        { char: 'ب', name: 'بَاء', word: 'بَطَّة', img: 'https://images.unsplash.com/photo-1555854816-802f188095e4?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تلعب مع البطة الصغيرة في البحيرة! كواك كواك!', order: 'الثاني' },
+        { char: 'ت', name: 'تَاء', word: 'تُفَّاحَة', img: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&q=80&w=400', desc: 'ماشا قطفت تفاحة حمراء لذيذة من حديقة الدب!', order: 'الثالث' },
+        { char: 'ث', name: 'ثَاء', word: 'ثَعْلَب', img: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&q=80&w=400', desc: 'انظروا! ماشا تلاحق الثعلب المكار في وسط الغابة!', order: 'الرابع' },
+        { char: 'ج', name: 'جِيم', word: 'جَمَل', img: 'https://images.unsplash.com/photo-1557124816-e9b7d5440de2?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تركب الجمل الصبور في رحلة عبر الصحراء الذهبية!', order: 'الخامس' },
+        { char: 'ح', name: 'حَاء', word: 'حِصَان', img: 'https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تطعم الحصان الأبيض القوي بعض الجزر اللذيذ!', order: 'السادس' },
+        { char: 'خ', name: 'خَاء', word: 'خَرُوف', img: 'https://images.unsplash.com/photo-1484557918186-7b4e59ad7335?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تمسح على صوف الخروف الناعم في المزرعة!', order: 'السابع' },
+        { char: 'د', name: 'دَال', word: 'دُبّ', img: 'https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&q=80&w=400', desc: 'صديقنا الدب العزيز! هو دائماً بجانب ماشا في كل مغامرة.', order: 'الثامن' },
+        { char: 'ذ', name: 'ذَال', word: 'ذِئْب', img: 'https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?auto=format&fit=crop&q=80&w=400', desc: 'الذئاب تسكن في الحافلة القديمة، وماشا دائماً ما تمازحهم!', order: 'التاسع' },
+        { char: 'ر', name: 'رَاء', word: 'رِيشَة', img: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=400', desc: 'ماشا وجدت ريشة طائر ملونة وتطير بها في الهواء!', order: 'العاشر' },
+        { char: 'ز', name: 'زَرَافَة', word: 'زَرَافَة', img: 'https://images.unsplash.com/photo-1526438423610-3f14307b58bc?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تنظر بإعجاب للزرافة الطويلة التي تأكل من أعالي الشجر!', order: 'الحادي عشر' },
+        { char: 'س', name: 'سِين', word: 'سَمَكَة', img: 'https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&q=80&w=400', desc: 'الدب يحاول اصطياد السمك، وماشا تساعده بصنارتها الصغيرة!', order: 'الثاني عشر' },
+        { char: 'ش', name: 'شِين', word: 'شَمْس', img: 'https://images.unsplash.com/photo-1529322745142-2611f77ec30a?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تستمتع بأشعة الشمس الدافئة في يوم جميل بالغابة!', order: 'الثالث عشر' },
+        { char: 'ص', name: 'صَقْر', word: 'صَقْر', img: 'https://images.unsplash.com/photo-1516233501160-aa096778a2e1?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تراقب الصقر القوي وهو يحلق عالياً فوق جبال الغابة!', order: 'الرابع عشر' },
+        { char: 'ض', name: 'ضِفْدَع', word: 'ضِفْدَع', img: 'https://images.unsplash.com/photo-1559253851-255024644d0e?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تحاول تقليد قفزة الضفدع الأخضر في البركة!', order: 'الخامس عشر' },
+        { char: 'ط', name: 'طَائِرَة', word: 'طَائِرَة', img: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تصنع طائرة ورقية وتطيرها عالياً في السماء!', order: 'السادس عشر' },
+        { char: 'ظ', name: 'ظَرْف', word: 'ظَرْف', img: 'https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تضع رسالة للدب في ظرف جميل لتعبر عن حبها له!', order: 'السابع عشر' },
+        { char: 'ع', name: 'عَيْن', word: 'عَيْن', img: 'https://images.unsplash.com/photo-1516053303496-e630869d80d2?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تكتشف العالم بعينيها الجميلتين، فكل شيء حولها مبهر!', order: 'الثامن عشر' },
+        { char: 'غ', name: 'غَزَال', word: 'غَزَال', img: 'https://images.unsplash.com/photo-1484406566174-9da000fda645?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تشاهد الغزال الرشيق وهو يركض بين أشجار الصنوبر!', order: 'التاسع عشر' },
+        { char: 'ف', name: 'فِيل', word: 'فِيل', img: 'https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تندهش من حجم الفيل الضخم وتلمس خرطومه الطويل!', order: 'العشرون' },
+        { char: 'ق', name: 'قِطَّة', word: 'قِطَّة', img: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تلاعب القطة السيامية الصغيرة بكرة الصوف الملونه!', order: 'الحادي والعشرون' },
+        { char: 'ك', name: 'كُرَة', word: 'كُرَة', img: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تلعب كرة القدم مع حيوانات الغابة، هي لاعبة ماهرة!', order: 'الثاني والعشرون' },
+        { char: 'ل', name: 'لَيْمُون', word: 'لَيْمُون', img: 'https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تتذوق الليمون الحامض وتغلق عينيها من شدة الحموضة!', order: 'الثالث والعشرون' },
+        { char: 'م', name: 'مَوْز', word: 'مَوْز', img: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تقشر الموزة لتقدمها لصديقها القرد في مغامرتهما!', order: 'الرابع والعشرون' },
+        { char: 'ن', name: 'نَحْلَة', word: 'نَحْلَة', img: 'https://images.unsplash.com/photo-1586221199511-c91796796440?auto=format&fit=crop&q=80&w=400', desc: 'نحلات الدب تعمل بجد، وماشا تحاول سرقة القليل من العسل!', order: 'الخامس والعشرون' },
+        { char: 'هـ', name: 'هَاتِف', word: 'هَاتِف', img: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تتصل بالدب لتخبره أنها قادمة لزيارته الآن!', order: 'السادس والعشرون' },
+        { char: 'و', name: 'وَرْدَة', word: 'وَرْدَة', img: 'https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تشم رائحة الوردة الجميلة في حقل الأزهار الواسع!', order: 'السابع والعشرون' },
+        { char: 'ي', name: 'يَد', word: 'يَد', img: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=400', desc: 'ماشا تضع يدها الصغيرة في يد الدب الكبيرة، هما أعز الأصدقاء!', order: 'الثامن والعشرون' }
+    ];
+
+    let currentLetterIdx = 0;
+    const bgMusic = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-toggle');
+    const musicIcon = document.getElementById('music-icon');
+    const musicText = document.getElementById('music-text');
+    const lettersContainer = document.getElementById('letters-container');
+    const speakBtn = document.getElementById('speak-action');
+    const speakIcon = document.getElementById('speak-icon');
+
+    function init() {
+        renderGrid();
+        updateUI(alphabet[0]);
+    }
+
+    function renderGrid() {
+        lettersContainer.innerHTML = '';
+        alphabet.forEach((item, index) => {
+            const btn = document.createElement('button');
+            btn.className = "group bg-white/90 backdrop-blur-sm p-4 rounded-2xl border-4 border-transparent hover:border-primary hover:scale-105 transition-all shadow-[0_8px_0_0_rgba(237,232,214,1)] hover:shadow-[0_8px_0_0_rgba(215,43,124,1)] text-center flex flex-col items-center gap-4";
+            btn.onclick = () => {
+                currentLetterIdx = index;
+                updateUI(item);
+                speakLesson(item);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+            
+            btn.innerHTML = `
+                <div class="text-headline-lg font-arabic-display text-tertiary group-hover:text-primary transition-colors">${item.char}</div>
+                <div class="w-full h-24 rounded-xl overflow-hidden bg-surface-container-high flex items-center justify-center relative">
+                    <img alt="${item.word}" class="w-full h-full object-cover" src="${item.img}"/>
+                    <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                </div>
+                <span class="font-bold text-tertiary group-hover:text-primary">${item.word}</span>
+            `;
+            lettersContainer.appendChild(btn);
+        });
+    }
+
+    function updateUI(data) {
+        const img = document.getElementById('main-letter-img');
+        img.style.opacity = '0';
+        
+        setTimeout(() => {
+            document.getElementById('main-letter-char').textContent = data.char;
+            document.getElementById('main-letter-title').textContent = `${data.name} - ${data.word}`;
+            document.getElementById('main-letter-desc').textContent = data.desc;
+            img.src = data.img;
+            document.getElementById('letter-order').textContent = `الحرف ${data.order}`;
+            img.style.opacity = '1';
+        }, 200);
+        
+        const progress = Math.min(100, Math.round(((currentLetterIdx + 1) / 28) * 100));
+        document.getElementById('progress-text').textContent = `لقد اكتشفت ${convertToArabicNumbers(currentLetterIdx + 1)} حروف من أصل ٢٨!`;
+        document.getElementById('progress-bar').style.width = `${progress}%`;
+        document.getElementById('progress-marker').style.right = `${progress}%`;
+
+        // Update Masha's bubble occasionally
+        const bubbles = ["أحسنت صنعاً!", "أنت ذكي جداً!", "هيا نواصل التعلم!", "ما هذا الحرف الجميل؟"];
+        if (Math.random() > 0.7) {
+            document.getElementById('masha-bubble').textContent = bubbles[Math.floor(Math.random() * bubbles.length)];
+        }
+    }
+
+    function convertToArabicNumbers(n) {
+        const arabicDigits = '٠١٢٣٤٥٦٧٨٩';
+        return n.toString().replace(/\d/g, d => arabicDigits[d]);
+    }
+
+    function speakLesson(data) {
+        if (!('speechSynthesis' in window)) return;
+        
+        window.speechSynthesis.cancel();
+        speakBtn.classList.add('audio-active');
+        speakIcon.textContent = 'volume_up';
+
+        const createUtterance = (text) => {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'ar-SA';
+            utterance.rate = 0.8; 
+            utterance.pitch = 1.3; // Higher pitch for Masha-like feel
+            return utterance;
+        };
+
+        const parts = [data.name, data.word, data.desc];
+        let partIdx = 0;
+
+        function speakNext() {
+            if (partIdx < parts.length) {
+                const utterance = createUtterance(parts[partIdx]);
+                utterance.onend = () => {
+                    partIdx++;
+                    setTimeout(speakNext, 400);
+                };
+                window.speechSynthesis.speak(utterance);
+            } else {
+                speakBtn.classList.remove('audio-active');
+            }
+        }
+        speakNext();
+    }
+
+    speakBtn.onclick = () => speakLesson(alphabet[currentLetterIdx]);
+
+    musicBtn.onclick = () => {
+        if (bgMusic.paused) {
+            bgMusic.play().catch(e => console.log("Audio play blocked"));
+            musicIcon.textContent = 'music_note';
+            musicText.textContent = 'إيقاف الموسيقى';
+            musicBtn.classList.add('bg-secondary');
+            musicBtn.classList.remove('bg-[#E63988]');
+        } else {
+            bgMusic.pause();
+            musicIcon.textContent = 'music_off';
+            musicText.textContent = 'تشغيل الموسيقى';
+            musicBtn.classList.add('bg-[#E63988]');
+            musicBtn.classList.remove('bg-secondary');
+        }
+    };
+
+    window.addEventListener('DOMContentLoaded', init);
+    
+    if (window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+</script>
+</body></html>
